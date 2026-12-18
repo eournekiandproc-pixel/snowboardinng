@@ -1,0 +1,125 @@
+:root {
+  --bg: #f4f7fb;
+  --surface: #ffffff;
+  --text: #1b2430;
+  --muted: #526071;
+  --accent: #1d6fa5;
+  --accent-hover: #15537c;
+  --border: #d5dfea;
+  --highlight: #ffe680;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0 auto;
+  max-width: 860px;
+  padding: 28px 20px 48px;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  line-height: 1.65;
+  color: var(--text);
+  background: var(--bg);
+}
+
+h1 {
+  margin: 0 0 18px;
+  font-size: clamp(1.8rem, 4vw, 2.5rem);
+  letter-spacing: 0.03em;
+  color: var(--accent-hover);
+  border-bottom: 3px solid var(--accent);
+  padding-bottom: 8px;
+}
+
+/* Interactive toolbar created by script.js */
+#snowboard-toolbar {
+  background: var(--surface) !important;
+  border: 1px solid var(--border) !important;
+  border-radius: 10px !important;
+  padding: 14px !important;
+  margin: 16px 0 22px !important;
+  box-shadow: 0 4px 14px rgba(27, 36, 48, 0.06);
+}
+
+#snowboard-toolbar button {
+  cursor: pointer;
+  border: 1px solid var(--accent);
+  background: var(--accent);
+  color: #fff;
+  padding: 7px 14px;
+  border-radius: 6px;
+  font-size: 0.92rem;
+  font-weight: 600;
+  transition: background 0.15s ease, transform 0.1s ease;
+}
+
+#snowboard-toolbar button:hover {
+  background: var(--accent-hover);
+}
+
+#snowboard-toolbar button:active {
+  transform: scale(0.98);
+}
+
+#snowboard-toolbar input[type="search"] {
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  color: var(--text);
+  background: var(--bg);
+}
+
+#snowboard-toolbar input[type="search"]:focus {
+  outline: 2px solid var(--accent);
+  outline-offset: 1px;
+  background: #fff;
+}
+
+/* Main guide text */
+p {
+  background: var(--surface);
+  padding: 22px 24px;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  white-space: pre-line;
+  margin: 0 0 24px;
+}
+
+mark {
+  background: var(--highlight);
+  color: var(--text);
+  padding: 1px 3px;
+  border-radius: 3px;
+}
+
+/* Media & links */
+img {
+  display: block;
+  width: 100%;
+  max-width: 600px;
+  height: auto !important;
+  margin: 0 auto 20px;
+  border-radius: 10px;
+  box-shadow: 0 8px 20px rgba(27, 36, 48, 0.12);
+}
+
+a {
+  display: inline-block;
+  margin: 6px 0 20px;
+  padding: 10px 16px;
+  background: var(--accent-hover);
+  color: #fff;
+  text-decoration: none;
+  font-weight: 600;
+  border-radius: 6px;
+}
+
+a:hover {
+  background: var(--accent);
+}
+
+audio {
+  display: block;
+  width: 100%;
+  margin-top: 10px;
+}
